@@ -493,3 +493,8 @@ h2,
     max-width: 100%;
   }
 }
+
+/* ——— Responsive images: <picture> wrappers don't affect layout ——— */
+picture {
+  display: contents;
+}
