@@ -9,7 +9,10 @@
   <meta property="og:title" content="Holvi Fintech Marketing, Events and Trade Fairs — Mike Morlock" />
   <meta property="og:description" content="Marketing &amp; Brand DACH · Campaigns · Events &amp; Trade Fairs" />
   <meta property="og:type" content="website" />
-  <link rel="icon" href="../assets/favicon.ico" />
+  <link rel="preconnect" href="https://type.cargo.site" crossorigin />
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="stylesheet" href="../styles.css" />
   <link rel="canonical" href="https://mikemorlock.de/holvi-fintech-marketing-events-and-trade-fairs/" />
   <meta property="og:url" content="https://mikemorlock.de/holvi-fintech-marketing-events-and-trade-fairs/" />
@@ -79,13 +82,14 @@
   </script>
 </head>
 <body>
-  <div class="menu-pin">
-    <a href="#menu" data-menu-open aria-label="Open menu">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="menu-pin">
+    <a href="#menu-overlay" data-menu-open role="button" aria-label="Open menu" aria-controls="menu-overlay" aria-expanded="false">
       <img src="../assets/menu-icon.svg" width="40" height="28" alt="" />
     </a>
-  </div>
+  </header>
 
-  <div id="menu-overlay" class="menu-overlay" hidden aria-hidden="true" role="dialog" aria-label="Menu">
+  <div id="menu-overlay" class="menu-overlay" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="menu-top">
       <div></div>
       <div class="menu-close"><a href="#" data-menu-close aria-label="Close menu">✕</a></div>
@@ -99,19 +103,19 @@
     <hr />
     <a class="menu-link" href="https://www.instagram.com/mike.morlock/" target="_blank" rel="noopener noreferrer">Instagram</a>
     <hr />
-    <a class="menu-link" href="https://www.linkedin.com/in/mikemorlock/" target="_blank" rel="noopener noreferrer">Linkedin</a>
+    <a class="menu-link" href="https://www.linkedin.com/in/mikemorlock/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     <hr />
     <div class="menu-contact mike scale-62">
       <br />
       Mike Morlock<br />
-      +4917664260281<br />
+      <a href="tel:+4917664260281">+49 176 64260281</a><br />
       <a href="mailto:mike.morlock@me.com">mike.morlock@me.com</a>
     </div>
     <br />
     <a class="button-7-8" href="mailto:mike.morlock@me.com">contact</a>
   </div>
 
-  <main class="page-content case-page">
+  <main id="main" class="page-content case-page">
     <div class="bodycopy">
       <br />
       <a class="button-7-1 back-link" href="../">back</a><br />
