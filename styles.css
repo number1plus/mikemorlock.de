@@ -1,27 +1,15 @@
 /* Cargo parity stylesheet for mikemorlock.de
-   Type: Monument Grotesk Variable via type.cargo.site
+   Type: Geist (self-hosted, OFL)
    Structure: 12-col column-set, pinned menu + legal footer, overlay Menü */
 
+/* Geist (Vercel), SIL Open Font License 1.1 – self-hosted, see assets/fonts/Geist-OFL.txt */
 @font-face {
   font-display: swap;
-  font-family: "Monument Grotesk Variable";
-  src: url("https://type.cargo.site/files/CargoMonumentGroteskPlusVariable.woff2")
-    format("woff2-variations"),
-    url("https://type.cargo.site/files/CargoMonumentGroteskPlusVariable.woff2")
-    format("woff2");
+  font-family: "Geist";
+  src: url("assets/fonts/geist-latin-wght-normal.woff2") format("woff2-variations"),
+    url("assets/fonts/geist-latin-wght-normal.woff2") format("woff2");
   font-style: normal;
-  font-weight: 200 1000;
-}
-
-@font-face {
-  font-display: swap;
-  font-family: "Monument Grotesk Variable";
-  src: url("https://type.cargo.site/files/CargoMonumentGroteskItalicPlusVariable.woff2")
-    format("woff2-variations"),
-    url("https://type.cargo.site/files/CargoMonumentGroteskItalicPlusVariable.woff2")
-    format("woff2");
-  font-style: italic;
-  font-weight: 200 1000;
+  font-weight: 100 900;
 }
 
 :root {
@@ -29,7 +17,7 @@
   --black-soft: rgba(0, 0, 0, 0.75);
   --accent: #ff0000;
   --bg: #fff;
-  --font: "Monument Grotesk Variable", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font: "Geist", "Helvetica Neue", Helvetica, Arial, sans-serif;
   /* Cargo --base-size ≈ min(vw,vh) * 0.0144 */
   --cargo-base: clamp(8.5px, 1.44vmin, 15.5px);
   --mike: 1.86rem; /* 3rem × 0.62 */
