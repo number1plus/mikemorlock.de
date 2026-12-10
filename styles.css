@@ -498,3 +498,107 @@ h2,
 picture {
   display: contents;
 }
+
+
+/* ——— 2026-12 design & accessibility refinements ——— */
+
+/* Accent red with WCAG AA contrast on white (5.0:1, was 4.0:1) */
+:root {
+  --accent: #e00000;
+}
+
+/* Readable line spacing for running text (was 1.0) */
+.mike {
+  line-height: 1.22;
+}
+.mike.scale-62,
+.scale-62,
+.menu-overlay .menu-contact {
+  line-height: 1.38;
+}
+h1,
+.heading-1 {
+  line-height: 1.06;
+}
+h2,
+.medium-bolt {
+  line-height: 1.12;
+}
+h3 {
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Comfortable line length for long-form text on case, services and about pages */
+.bodycopy > span.mike,
+.bodycopy > .heading-1 {
+  max-width: 34em;
+}
+.bodycopy > span.mike.scale-62,
+.bodycopy > h3.mike {
+  max-width: 54em;
+}
+
+/* Keep text clear of the pinned menu icon on larger screens */
+@media (min-width: 701px) {
+  .page-content,
+  .page-content.case-page,
+  .page-content.legal-page {
+    padding-right: max(5rem, 88px);
+  }
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.image-link:focus-visible img {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Skip link for keyboard and screen-reader users */
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -100px;
+  z-index: 100;
+  padding: 0.6em 0.9em;
+  background: #fff;
+  color: var(--black);
+  font-size: var(--mike);
+  border: 2px solid var(--accent);
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* Subtle hover feedback on case images */
+.case-block .image-link img {
+  transition: opacity 0.2s ease;
+}
+.case-block .image-link:hover img {
+  opacity: 0.88;
+}
+
+/* Larger touch targets for standalone links on phones (WCAG 2.5.8) */
+@media (max-width: 700px) {
+  .bodycopy .scale-62 a,
+  .legal-footer a,
+  .menu-overlay .menu-contact a {
+    display: inline-block;
+    padding-block: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}

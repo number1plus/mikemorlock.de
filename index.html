@@ -9,7 +9,10 @@
   <meta property="og:title" content="Mike Morlock | Brand Activation &amp; Campaign Consultant Berlin" />
   <meta property="og:description" content="Brand activation &amp; campaign consultant in Berlin. Case studies for N26, Holvi, Volkswagen x Hermes, Werder Bremen and 42 Berlin: strategy, campaigns, events." />
   <meta property="og:type" content="website" />
-  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="preconnect" href="https://type.cargo.site" crossorigin />
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="canonical" href="https://mikemorlock.de/" />
   <meta property="og:url" content="https://mikemorlock.de/" />
@@ -97,7 +100,10 @@
           "Brand ambassador programs",
           "Creator marketing",
           "Fintech marketing",
-          "Exhibition production"
+          "Exhibition production",
+          "Community formats",
+          "Stakeholder and partner networks",
+          "Creator partnerships"
         ],
         "makesOffer": [
           {
@@ -164,8 +170,44 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Community building, creator & ambassador programs",
+              "name": "Community building & ambassador programs",
               "url": "https://mikemorlock.de/services/#community",
+              "provider": {
+                "@id": "https://mikemorlock.de/#person"
+              },
+              "areaServed": "Berlin, Germany and remote"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Creator marketing & partnerships",
+              "url": "https://mikemorlock.de/services/#creators",
+              "provider": {
+                "@id": "https://mikemorlock.de/#person"
+              },
+              "areaServed": "Berlin, Germany and remote"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Community formats",
+              "url": "https://mikemorlock.de/services/#community-formats",
+              "provider": {
+                "@id": "https://mikemorlock.de/#person"
+              },
+              "areaServed": "Berlin, Germany and remote"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Stakeholder & partner networks in Berlin",
+              "url": "https://mikemorlock.de/services/#partner-networks",
               "provider": {
                 "@id": "https://mikemorlock.de/#person"
               },
@@ -233,13 +275,14 @@
   </script>
 </head>
 <body>
-  <div class="menu-pin">
-    <a href="#menu" data-menu-open aria-label="Open menu">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="menu-pin">
+    <a href="#menu-overlay" data-menu-open role="button" aria-label="Open menu" aria-controls="menu-overlay" aria-expanded="false">
       <img src="assets/menu-icon.svg" width="40" height="28" alt="" />
     </a>
-  </div>
+  </header>
 
-  <div id="menu-overlay" class="menu-overlay" hidden aria-hidden="true" role="dialog" aria-label="Menu">
+  <div id="menu-overlay" class="menu-overlay" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="menu-top">
       <div></div>
       <div class="menu-close"><a href="#" data-menu-close aria-label="Close menu">✕</a></div>
@@ -253,19 +296,19 @@
     <hr />
     <a class="menu-link" href="https://www.instagram.com/mike.morlock/" target="_blank" rel="noopener noreferrer">Instagram</a>
     <hr />
-    <a class="menu-link" href="https://www.linkedin.com/in/mikemorlock/" target="_blank" rel="noopener noreferrer">Linkedin</a>
+    <a class="menu-link" href="https://www.linkedin.com/in/mikemorlock/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     <hr />
     <div class="menu-contact mike scale-62">
       <br />
       Mike Morlock<br />
-      +4917664260281<br />
+      <a href="tel:+4917664260281">+49 176 64260281</a><br />
       <a href="mailto:mike.morlock@me.com">mike.morlock@me.com</a>
     </div>
     <br />
     <a class="button-7-8" href="mailto:mike.morlock@me.com">contact</a>
   </div>
 
-  <main class="page-content">
+  <main id="main" class="page-content">
     <div class="bodycopy">
       <br />
       <div class="column-set mobile-stack">
