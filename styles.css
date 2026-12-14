@@ -590,3 +590,106 @@ button:focus-visible {
     transition: none !important;
   }
 }
+
+/* ——— 2026-12 consent banner (Google Analytics only after opt-in) ——— */
+.consent {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 45; /* below the menu overlay (50) */
+  background: #fff;
+  border-top: 1px solid rgba(0, 0, 0, 0.18);
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.06);
+  font-size: max(15px, calc(var(--mike) * 0.62));
+  line-height: 1.4;
+  color: var(--black);
+}
+.consent[hidden] {
+  display: none !important;
+}
+.consent__inner {
+  max-width: 72em;
+  margin: 0 auto;
+  padding: 1.1em 1.5rem calc(1.1em + env(safe-area-inset-bottom, 0px));
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "title actions" "text actions";
+  column-gap: 2.5em;
+  row-gap: 0.25em;
+  align-items: center;
+}
+.consent__title {
+  grid-area: title;
+  margin: 0;
+  font-size: 1em;
+  font-weight: 500;
+}
+.consent__text {
+  grid-area: text;
+  margin: 0;
+  max-width: 54em;
+}
+.consent__text a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.consent__actions {
+  grid-area: actions;
+  display: flex;
+  gap: 0.6em;
+}
+/* Both choices look the same: no nudging towards "Accept" */
+.consent__btn {
+  font: inherit;
+  font-weight: 500;
+  color: var(--black);
+  background: #fff;
+  border: 1px solid var(--black);
+  border-radius: 999px;
+  padding: 0.6em 1.4em;
+  min-height: 44px;
+  min-width: 8.5em;
+  cursor: pointer;
+}
+.consent__btn:hover {
+  color: #fff;
+  background: var(--black);
+}
+.consent-link {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.consent-link:hover {
+  color: var(--accent);
+}
+/* Keep the footer reachable while the banner is shown */
+html.consent-open body {
+  padding-bottom: 9rem;
+}
+@media (max-width: 700px) {
+  .consent__inner {
+    grid-template-columns: 1fr;
+    grid-template-areas: "title" "text" "actions";
+    row-gap: 0.5em;
+  }
+  .consent__actions {
+    margin-top: 0.4em;
+  }
+  .consent__btn {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  html.consent-open body {
+    padding-bottom: 16rem;
+  }
+}
+@media print {
+  .consent {
+    display: none !important;
+  }
+}
