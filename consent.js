@@ -37,9 +37,9 @@
       label: "Datenschutz-Einstellungen",
       title: "Datenschutz-Einstellungen",
       text:
-        "Mit deiner Einwilligung nutze ich Google Analytics, um zu sehen, wie Besucher diese Website nutzen. " +
+        "Mit Ihrer Einwilligung nutze ich Google Analytics, um zu sehen, wie Besucher diese Website nutzen. " +
         "Dabei werden Cookies gesetzt und Daten an Google übermittelt, ggf. auch in die USA. " +
-        "Du kannst deine Wahl jederzeit über „Datenschutz-Einstellungen“ unten auf jeder Seite ändern.",
+        "Sie können Ihre Wahl jederzeit über „Datenschutz-Einstellungen“ unten auf jeder Seite ändern.",
       more: "Datenschutzerklärung",
       accept: "Akzeptieren",
       decline: "Ablehnen",
