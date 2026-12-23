@@ -15,7 +15,7 @@
   var COOKIE_DAYS = 60; // _ga cookie lifetime, matches 2-month retention in GA
 
   var root = document.documentElement;
-  var lang = (navigator.language || "").toLowerCase().indexOf("de") === 0 ? "de" : "en";
+  var lang = (root.lang === "de" || (navigator.language || "").toLowerCase().indexOf("de") === 0) ? "de" : "en";
   var base = (function () {
     var s = document.currentScript && document.currentScript.getAttribute("src");
     return s ? s.replace(/consent\.js.*$/, "") : "/";
