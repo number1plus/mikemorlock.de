@@ -1,68 +1,209 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mikemorlock.de/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/" />
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://mikemorlock.de/42-berlin-and-wolfsburg-student-recruitment-campaign/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mikemorlock.de/de/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mikemorlock.de/de/leistungen/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/42-berlin-recruiting-kampagne/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/42-berlin-and-wolfsburg-student-recruitment-campaign/" />
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mikemorlock.de/services/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://mikemorlock.de/about/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/ueber-mich/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/about/" />
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mikemorlock.de/council-plus-art-exhibitions-berlin/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/council-plus-kunstausstellungen-berlin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/council-plus-art-exhibitions-berlin/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/" />
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/42-berlin-recruiting-kampagne/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/42-berlin-recruiting-kampagne/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/42-berlin-and-wolfsburg-student-recruitment-campaign/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/council-plus-kunstausstellungen-berlin/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/council-plus-kunstausstellungen-berlin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/council-plus-art-exhibitions-berlin/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/datenschutz/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/datenschutz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/privacy-policy/" />
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/future-logistics-challenge/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/future-logistics-challenge/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/volkswagen-x-hermes-future-logistics-challenge/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/holvi-marketing-kampagne/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/holvi-marketing-kampagne/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/holvi-fintech-marketing-events-and-trade-fairs/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/impressum/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/impressum/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/imprint/" />
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/leistungen/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/leistungen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/services/" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/n26-marketing-strategie/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/n26-marketing-strategie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/n26-brand-strategy-and-community-case-study/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/ratgeber/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/guides/" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/ratgeber/eventkonzept-vorlage/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/ratgeber/fibe-berlin-2027/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/ratgeber/fibe-berlin-2027/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/guides/fibe-berlin-2027/" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/ratgeber/messeauftritt-planen/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/ratgeber/startup-challenge-organisieren/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/ratgeber/startup-challenge-organisieren/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/guides/how-to-run-a-startup-challenge/" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/ueber-mich/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/ueber-mich/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/about/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/de/werder-lab-startup-challenge/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/werder-lab-startup-challenge/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/werder-lab-startup-challenge-for-werder-bremen/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/guides/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/guides/" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/guides/fibe-berlin-2027/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/ratgeber/fibe-berlin-2027/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/guides/fibe-berlin-2027/" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/guides/how-to-run-a-startup-challenge/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/ratgeber/startup-challenge-organisieren/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/guides/how-to-run-a-startup-challenge/" />
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mikemorlock.de/holvi-fintech-marketing-events-and-trade-fairs/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mikemorlock.de/n26-brand-strategy-and-community-case-study/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mikemorlock.de/volkswagen-x-hermes-future-logistics-challenge/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mikemorlock.de/werder-lab-startup-challenge-for-werder-bremen/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/holvi-marketing-kampagne/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/holvi-fintech-marketing-events-and-trade-fairs/" />
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mikemorlock.de/imprint/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/impressum/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/imprint/" />
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://mikemorlock.de/n26-brand-strategy-and-community-case-study/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/n26-marketing-strategie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/n26-brand-strategy-and-community-case-study/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mikemorlock.de/privacy-policy/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/datenschutz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/privacy-policy/" />
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/services/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/leistungen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/services/" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/volkswagen-x-hermes-future-logistics-challenge/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/future-logistics-challenge/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/volkswagen-x-hermes-future-logistics-challenge/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mikemorlock.de/werder-lab-startup-challenge-for-werder-bremen/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mikemorlock.de/de/werder-lab-startup-challenge/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikemorlock.de/werder-lab-startup-challenge-for-werder-bremen/" />
+    <priority>0.8</priority>
   </url>
 </urlset>
