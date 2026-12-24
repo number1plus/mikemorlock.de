@@ -144,7 +144,7 @@
     banner.innerHTML =
       '<div class="consent__inner">' +
       '<h2 class="consent__title" id="consent-title">' + T.title + "</h2>" +
-      '<p class="consent__text">' + T.text + ' <a href="' + base + 'privacy-policy/#analytics">' + T.more + "</a></p>" +
+      '<p class="consent__text">' + T.text + ' <a href="' + base + (lang === "de" ? "de/datenschutz/" : "privacy-policy/") + '#analytics">' + T.more + "</a></p>" +
       '<div class="consent__actions">' +
       '<button type="button" class="consent__btn" data-consent="decline">' + T.decline + "</button>" +
       '<button type="button" class="consent__btn" data-consent="accept">' + T.accept + "</button>" +

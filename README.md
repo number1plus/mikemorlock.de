@@ -2,6 +2,8 @@
 
 Static rebuild of [mikemorlock.de](https://www.mikemorlock.de) — Mike Morlock’s brand activation & campaign consultant portfolio (Berlin). Migrated off Cargo Collective into plain HTML + CSS + assets, following the same approach as [number1plus.com](https://number1plus.com) ([`number1plus/N1-`](https://github.com/number1plus/N1-)).
 
+> Version 2 (December 2026): German and English site with guides under `/de/ratgeber/` and `/guides/`.
+
 ## Pages
 
 - `/` — home (intro, selected cases, further clients)
